@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "tokenencrypt",
+        "uuid": 586628,
+        "checksum": "047frc"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "production"
+    }
+}
